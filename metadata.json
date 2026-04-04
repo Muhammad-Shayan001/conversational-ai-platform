@@ -1,0 +1,6 @@
+{
+  "name": "AgentPulse AI - Conversational AI Platform",
+  "description": "Production-grade marketing landing page and interactive sandbox for AgentPulse AI chatbot builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
